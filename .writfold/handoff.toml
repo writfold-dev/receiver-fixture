@@ -1,2 +1,2 @@
 schema = "writfold-handoff/1"
-required = ["test"]
+required = []
