@@ -1,0 +1,3 @@
+schema = "writfold-plan/1"
+name = "ship"
+steps = ["build:"]
